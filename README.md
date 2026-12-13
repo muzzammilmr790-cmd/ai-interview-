@@ -1,6 +1,26 @@
 # 🎙️ JobPilot AI — Interactive Voice & Video Mock Interviewer
 
-JobPilot AI is a modern, real-time AI-powered mock technical interview platform built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS v4**. It provides job seekers with a realistic video call environment to practice technical and behavioral interviews, receive real-time speech transcription, and obtain instant, comprehensive multi-metric evaluations powered by AI.
+JobPilot AI is a modern, real-time AI-powered mock technical interview platform built with **React 19**, **TypeScript**, **Vite 8**, and **Tailwind CSS v4**. It provides job seekers with a realistic video call environment to practice technical and behavioral interviews, receive real-time speech transcription, and obtain instant, comprehensive multi-metric evaluations powered by AI.
+
+Live Demo: [ai-interview-one-delta.vercel.app](https://ai-interview-one-delta.vercel.app/)
+
+---
+
+## 📸 Screenshots
+
+### Interview Configuration & Role Setup
+![JobPilot AI Setup Screen](./docs/screenshots/setup-screen.jpg)
+
+### Live Voice & Video Mock Interview Room
+![JobPilot AI Live Interview Room](./docs/screenshots/live-interview-room.jpg)
+
+### Multi-Metric Performance Scorecard
+![JobPilot AI Performance Scorecard](./docs/screenshots/scorecard-overview.jpg)
+
+### Question-by-Question Evaluation & Recorded Playback
+![JobPilot AI Question Breakdown](./docs/screenshots/scorecard-breakdown.jpg)
+
+![JobPilot AI Video Playback & Benchmark](./docs/screenshots/scorecard-video-playback.jpg)
 
 ---
 
@@ -32,6 +52,32 @@ JobPilot AI is a modern, real-time AI-powered mock technical interview platform 
 
 ---
 
+## 📂 Project Structure
+
+```text
+ai-interview/
+├── index.html
+├── package.json
+├── vite.config.ts
+└── src/
+    ├── App.tsx
+    ├── types/interview.ts
+    ├── services/
+    │   ├── aiService.ts            # Gemini API prompt & evaluation engine + preset fallbacks
+    │   ├── speechService.ts        # Web Speech STT/TTS & phonetic technical jargon correction
+    │   ├── mediaStorageService.ts  # Camera/mic MediaDevices handling
+    │   └── storageService.ts       # LocalStorage session history & API key config
+    └── components/
+        ├── Navbar.tsx
+        ├── SetupScreen.tsx         # Role, category, difficulty & timer configuration
+        ├── InterviewRoom.tsx       # Live camera preview, countdown & STT/TTS loop
+        ├── ScorecardScreen.tsx     # 0–100 multi-metric evaluation & benchmark answers
+        ├── HistoryScreen.tsx       # Past mock interview scorecards
+        └── Modal.tsx
+```
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -41,9 +87,10 @@ JobPilot AI is a modern, real-time AI-powered mock technical interview platform 
 
 ### Installation
 
-1. Navigate to the project directory:
+1. Clone the repository and navigate to the project directory:
    ```bash
-   cd projects/ai-interview
+   git clone https://github.com/muzzammilmr790-cmd/ai-interview-.git
+   cd ai-interview-
    ```
 
 2. Install dependencies:
@@ -82,5 +129,5 @@ To enable live AI question generation and AI feedback synthesis:
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source under the MIT License.
 
